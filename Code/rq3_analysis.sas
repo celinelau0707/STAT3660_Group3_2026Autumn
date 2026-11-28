@@ -1,6 +1,6 @@
 /* RQ3: Relationship btw rental index & housing supply and vacancy conditions */
 
-libname data '/home/u64592378/data';  /*Define library*/
+libname data "&root/Data";  /*Define library*/
 proc contents data=data.completion_cleaned;  /*to check the structure of each dataset*/
 title 'Dataset Structure - Housing Completions';
 run;
@@ -90,7 +90,7 @@ run;
 
 /* ============================================================================= */
 /* Dataset 2 analysis */
-libname raw '/home/u64592378/data';  /*define library for dataset2*/
+libname raw "&root/Data";  /*define library for dataset2*/
 proc contents data=raw.rental_clean;  /*check the datasets*/
 title 'Dataset Structure - Rental Index';
 run;

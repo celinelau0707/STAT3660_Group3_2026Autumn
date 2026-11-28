@@ -1,9 +1,9 @@
 /*define library project for sas code*/
-libname project '/home/u64592418/project';
+libname project "&root/Data";
 /*define library where the cleaned dataset saved*/
-libname data '/home/u64592418/data';	
+libname data "&root/Data";	
 /*variable contain raw dataset path, replace it with your own dataset1*/
-%let dataset = '/home/u64592418/project/private_domestic.xls';	
+%let dataset = &root/Data/private_domestic.xls;	
 *------------------------------------------------------------------------------------------------------*;
 proc import datafile = "&dataset."
     out = project.Completion
